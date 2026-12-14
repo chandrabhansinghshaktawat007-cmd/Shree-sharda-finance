@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="SSA Shree Sharda Finance — loan and insurance assistance in Udaipur, Rajasthan. Explore home, personal, business, vehicle, project and property loan options.">
+  <title>SSA Shree Sharda Finance | Udaipur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#102b46;--blue:#1d5277;--gold:#d8a94e;--cream:#f7f5f0;--ink:#172b3b;--muted:#637383;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}.container{width:min(1140px,92%);margin:auto}
+    .topbar{background:#0b2035;color:#dce5ed;font-size:13px;padding:9px 0}.topbar .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e8edf0}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);letter-spacing:.2px}
+    .logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(145deg,var(--gold),#f2d38b);display:grid;place-items:center;color:var(--navy);font-weight:900;font-size:17px;box-shadow:0 5px 15px #d8a94e55}
+    .brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700}.navlinks{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:600;color:#405364}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:7px;padding:13px 20px;font:700 14px "DM Sans";cursor:pointer;transition:.2s}
+    .btn-gold{background:var(--gold);color:#142b40}.btn-gold:hover{background:#e8bd6d;transform:translateY(-2px)}.btn-outline{border:1px solid #ffffff80;color:white;background:transparent}
+    .hero{background:radial-gradient(circle at 80% 30%,#2c6282 0,transparent 34%),linear-gradient(115deg,#0c233a,#163e5c);color:white;padding:92px 0 86px;overflow:hidden;position:relative}
+    .hero:after{content:"SSA";position:absolute;right:3%;bottom:-85px;font-size:clamp(180px,28vw,360px);font-weight:800;color:#ffffff08;letter-spacing:-20px}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;position:relative;z-index:1}
+    .eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase}
+    h1,h2,h3{margin:0;line-height:1.15}h1{font:700 clamp(42px,5.5vw,66px) "Playfair Display",serif;margin:18px 0 20px;max-width:700px}
+    .hero p{font-size:17px;color:#d6e1e9;max-width:570px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .trustbox{background:#ffffff12;border:1px solid #ffffff26;border-radius:18px;padding:28px;backdrop-filter:blur(8px)}
+    .trustbox h3{font:700 24px "Playfair Display";margin-bottom:20px}.trust-row{display:flex;gap:13px;padding:14px 0;border-bottom:1px solid #ffffff20}.trust-row:last-child{border:0}
+    .tick{width:27px;height:27px;flex:0 0 27px;border-radius:50%;display:grid;place-items:center;background:#d8a94e;color:#142b40;font-weight:900}
+    .trust-row b{display:block;font-size:14px}.trust-row span:last-child{font-size:12px;color:#c8d5df}
+    .strip{background:var(--cream);padding:22px 0}.strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}.strip b{display:block;color:var(--navy);font-size:15px}.strip span{font-size:12px;color:var(--muted)}
+    section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head h2{font:700 clamp(30px,4vw,42px) "Playfair Display";color:var(--navy);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .services{background:#fff}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid #e7edf0;border-radius:13px;padding:25px;background:white;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #102b4612;border-color:#e1c17e}
+    .icon{width:48px;height:48px;border-radius:12px;background:#fbf3e3;color:#95691d;display:grid;place-items:center;font-size:22px;margin-bottom:18px}.card h3{font-size:18px;color:var(--navy);margin-bottom:9px}.card p{margin:0;color:var(--muted);font-size:13px}
+    .about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.about-panel{background:linear-gradient(145deg,#102b46,#1d5277);color:white;padding:38px;border-radius:18px;min-height:310px;display:flex;flex-direction:column;justify-content:space-between}
+    .about-panel .big{font:700 66px "Playfair Display";color:var(--gold)}.about-panel p{color:#d6e1e9;margin:0}.about-copy h2{font:700 39px "Playfair Display";color:var(--navy);margin:13px 0 18px}.about-copy p{color:var(--muted)}
+    .points{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:24px}.point{font-size:13px;font-weight:700;color:var(--navy);display:flex;gap:9px;align-items:center}.point i{font-style:normal;color:#a87927}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:25px;border-left:3px solid var(--gold);background:#fafbfc}.step strong{font:700 32px "Playfair Display";color:#d4a64b}.step h3{font-size:17px;margin:8px 0}.step p{font-size:13px;color:var(--muted);margin:0}
+    .contact{background:#102b46;color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#c4d2dc}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+    .contact-info h3{font:700 26px "Playfair Display";margin-bottom:15px}.contact-info p{color:#c7d5df;font-size:14px}.info-item{padding:15px 0;border-bottom:1px solid #ffffff20}.info-item b{display:block;color:var(--gold);font-size:12px;letter-spacing:1px;text-transform:uppercase}.info-item span{font-size:14px}
+    form{background:white;color:var(--ink);padding:28px;border-radius:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:12px;font-weight:700;color:#425464}input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #dce4e9;border-radius:7px;font:14px "DM Sans";background:#fff;color:var(--ink)}textarea{min-height:95px;resize:vertical}.full{grid-column:1/-1}form .btn{width:100%}.fineprint{font-size:11px;color:#738391;grid-column:1/-1;margin:0}
+    footer{background:#091b2d;color:#b9c8d3;padding:25px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.navlinks{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:68px 0}.trustbox{max-width:520px}.cards{grid-template-columns:repeat(2,1fr)}.about-grid{gap:30px}}
+    @media(max-width:560px){nav{height:68px}.topbar .container{justify-content:center}.hero{padding:58px 0}.hero p{font-size:15px}.cards,.steps,.strip-grid{grid-template-columns:1fr}.strip-grid{gap:14px}.strip-grid>div{padding:7px}.points{grid-template-columns:1fr}section{padding:62px 0}form{grid-template-columns:1fr;padding:21px}.full{grid-column:auto}.about-copy h2{font-size:32px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Loan &amp; Insurance Assistance</span><span>Udaipur, Rajasthan · Serving customers with care</span></div></div>
+  <header><nav class="container">
+    <a class="brand" href="#home"><span class="logo">SSA</span><span>SHREE SHARDA FINANCE<small>LOAN &amp; INSURANCE SERVICES</small></span></a>
+    <div class="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#process">How It Works</a><a href="#contact">Contact</a></div>
+    <a class="btn btn-gold" href="#contact">Enquire Now ↗</a>
+  </nav></header>
+  <main>
+    <section class="hero" id="home"><div class="container hero-grid">
+      <div><div class="eyebrow">Your finance assistance partner</div><h1>Move closer to your goals with the right finance.</h1>
+        <p>Explore loan and insurance options with personal guidance from SSA Shree Sharda Finance, Udaipur. We help you understand the process and connect with suitable financial options.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#contact">Talk to Our Team →</a><a class="btn btn-outline" href="#services">Explore Services</a></div>
+      </div>
+      <div class="trustbox"><h3>Finance solutions, made easier.</h3>
+        <div class="trust-row"><span class="tick">✓</span><div><b>Guidance that starts with you</b><span>Discuss your requirement and understand available options.</span></div></div>
+        <div class="trust-row"><span class="tick">✓</span><div><b>Multiple finance categories</b><span>Home, personal, business, vehicle and property loan assistance.</span></div></div>
+        <div class="trust-row"><span class="tick">✓</span><div><b>Support through the process</b><span>Know the documents and next steps before you apply.</span></div></div>
+      </div>
+    </div></section>
+    <div class="strip"><div class="container strip-grid">
+      <div><b>Udaipur Based</b><span>Local assistance in Rajasthan</span></div><div><b>Loan &amp; Insurance</b><span>Multiple financial service categories</span></div><div><b>Customer First</b><span>Clear guidance at every step</span></div>
+    </div></div>
+    <section class="services" id="services"><div class="container">
+      <div class="section-head"><div class="eyebrow">What we help with</div><h2>Our Financial Services</h2><p>Tell us what you are planning. Our team can help you explore the relevant finance or insurance category.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">⌂</div><h3>Home Loan</h3><p>Assistance for home purchase, construction and eligible home-loan requirements.</p></article>
+        <article class="card"><div class="icon">₹</div><h3>Personal Loan</h3><p>Explore personal finance options based on your profile and lender eligibility.</p></article>
+        <article class="card"><div class="icon">▤</div><h3>Business Loan</h3><p>Finance assistance for business needs, working capital and eligible requirements.</p></article>
+        <article class="card"><div class="icon">◇</div><h3>Vehicle Loan</h3><p>Guidance for vehicle finance options and the application process.</p></article>
+        <article class="card"><div class="icon">⌂</div><h3>Property Loan / LAP</h3><p>Explore loan-against-property and other property-backed finance options.</p></article>
+        <article class="card"><div class="icon">▦</div><h3>Project Loan</h3><p>Initial assistance for eligible project finance requirements.</p></article>
+        <article class="card"><div class="icon">↗</div><h3>Balance Transfer</h3><p>Understand possible balance-transfer options and associated terms.</p></article>
+        <article class="card"><div class="icon">＋</div><h3>Health Insurance</h3><p>Explore health insurance options to help protect against medical expenses.</p></article>
+        <article class="card"><div class="icon">♡</div><h3>Life Insurance</h3><p>Get assistance understanding life insurance options and coverage needs.</p></article>
+      </div>
+    </div></section>
+    <section class="about" id="about"><div class="container about-grid">
+      <div class="about-panel"><div><div class="eyebrow">SSA · Udaipur</div><div class="big">Trust.<br>Clarity.</div></div><p>Making finance conversations simpler, one customer at a time.</p></div>
+      <div class="about-copy"><div class="eyebrow">About SSA</div><h2>A more informed way to explore finance.</h2><p>SSA Shree Sharda Finance supports customers in understanding loan and insurance options. We focus on listening to your requirement, explaining the process and helping you take the next step with better clarity.</p><div class="points"><div class="point"><i>✓</i> Requirement-based guidance</div><div class="point"><i>✓</i> Document checklist support</div><div class="point"><i>✓</i> Clear process communication</div><div class="point"><i>✓</i> Local Udaipur presence</div></div></div>
+    </div></section>
+    <section id="process"><div class="container"><div class="section-head"><div class="eyebrow">Simple steps</div><h2>How It Works</h2><p>A clear starting point for your finance enquiry.</p></div>
+      <div class="steps"><div class="step"><strong>01</strong><h3>Share Your Requirement</h3><p>Tell us which loan or insurance service you are looking for.</p></div><div class="step"><strong>02</strong><h3>Discuss Your Options</h3><p>Understand the possible options, eligibility factors and documents.</p></div><div class="step"><strong>03</strong><h3>Take the Next Step</h3><p>Proceed with an application if a suitable option is available.</p></div></div>
+    </div></section>
+    <section class="contact" id="contact"><div class="container"><div class="section-head"><div class="eyebrow">Let's connect</div><h2>Start a Conversation</h2><p>Share a few details and our team can get back to you.</p></div>
+      <div class="contact-grid"><div class="contact-info"><h3>SSA Shree Sharda Finance</h3><p>For loan and insurance enquiries, visit our office or send us your requirement using the enquiry form.</p>
+        <div class="info-item"><b>Office Address</b><span>Road No. 4, Kanpur, Madri,<br>Udaipur, Rajasthan 313001</span></div>
+        <div class="info-item"><b>Services</b><span>Loan assistance · Insurance assistance</span></div>
+        <div class="info-item"><b>Business Hours</b><span>Please contact the office to confirm availability.</span></div>
+      </div>
+      <form id="leadForm">
+        <label>Your Name<input name="name" required placeholder="Enter your name"></label>
+        <label>Mobile Number<input name="mobile" required inputmode="tel" pattern="[0-9+ -]{10,15}" placeholder="Enter mobile number"></label>
+        <label>I'm Interested In<select name="service" required><option value="">Select a service</option><option>Home Loan</option><option>Personal Loan</option><option>Business Loan</option><option>Vehicle Loan</option><option>Property Loan / LAP</option><option>Project Loan</option><option>Balance Transfer</option><option>Health Insurance</option><option>Life Insurance</option><option>Other</option></select></label>
+        <label>Preferred Contact<select name="contact"><option>Phone Call</option><option>WhatsApp</option></select></label>
+        <label class="full">Message<textarea name="message" placeholder="Briefly tell us what you need (optional)"></textarea></label>
+        <div class="full"><button class="btn btn-gold" type="submit">Submit Enquiry →</button></div>
+        <p class="fineprint">Your details will be used only to respond to this enquiry. Submitting does not guarantee loan approval or insurance issuance.</p>
+      </form></div>
+    </div></section>
+  </main>
+  <footer><div class="container foot"><span>© <span id="year"></span> SSA Shree Sharda Finance. All rights reserved.</span><span>Loan and insurance services are subject to lender / insurer terms, eligibility and approval.</span></div></footer>
+  <script>
+    // Add your business WhatsApp number below with country code, digits only.
+    // Example format: 91XXXXXXXXXX
+    const BUSINESS_WHATSAPP_NUMBER = "919145948530";
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("leadForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const data = new FormData(this);
+      const msg = `SSA Website Enquiry%0AName: ${encodeURIComponent(data.get("name"))}%0AMobile: ${encodeURIComponent(data.get("mobile"))}%0AService: ${encodeURIComponent(data.get("service"))}%0APreference: ${encodeURIComponent(data.get("contact"))}%0AMessage: ${encodeURIComponent(data.get("message") || "Not provided")}`;
+      if (!BUSINESS_WHATSAPP_NUMBER) {
+        alert("Website form is ready. Add your business WhatsApp number in index.html to receive enquiries.");
+        return;
+      }
+      window.open(`https://wa.me/${BUSINESS_WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
